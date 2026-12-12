@@ -11,6 +11,7 @@ services:
     environment:
       - OLLAMA_URL=http://ollama:11434
       - MODEL=llama3.2:1b
+      - SYSTEM_PROMPT=Tu es un assistant de révision pour étudiants. Réponds uniquement en français et de manière concise.
     depends_on:
       - ollama
 
